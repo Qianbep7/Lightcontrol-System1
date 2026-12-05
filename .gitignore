@@ -1,0 +1,26 @@
+# ===== Keil MDK 编译产物 =====
+Objects/
+Listings/
+DebugConfig/
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+*.lnp
+*.htm
+*.dep
+*.map
+*.lst
+*.bak
+
+# ===== Keil 用户界面状态(每人不同,不提交) =====
+*.uvguix.*
+
+# ===== 日志与临时文件 =====
+*.log
+__pycache__/
+*.pyc
+
+# ===== 其他 =====
+*.pdf
